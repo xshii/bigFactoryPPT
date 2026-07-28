@@ -1,0 +1,3 @@
+# 把视觉母版 .pptx 放在这里
+# 推荐命名：huawei-style.pptx, minimalist.pptx, dark.pptx
+# 脚本默认找 default.pptx，找不到则用 python-pptx 内置主题
